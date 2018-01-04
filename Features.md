@@ -1,5 +1,3 @@
-
-## # Features:
 * GUI Based
 * Hooked into [Vault]
 * Win Tax (Changeable in Config.yml)
